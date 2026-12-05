@@ -1,0 +1,474 @@
+[
+  {
+    "id": "merge",
+    "name": "Merge PDF",
+    "category": "Organization",
+    "description": "Combine PDFs in upload order.",
+    "options": [],
+    "multiple": true,
+    "accept": ".pdf"
+  },
+  {
+    "id": "split",
+    "name": "Split PDF",
+    "category": "Organization",
+    "description": "Export one PDF per page as a ZIP.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "extract",
+    "name": "Extract pages",
+    "category": "Organization",
+    "description": "Keep selected pages in order.",
+    "options": [
+      {
+        "key": "pages",
+        "label": "Pages (e.g. 1,3-5)",
+        "initial": "1"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "remove",
+    "name": "Remove pages",
+    "category": "Organization",
+    "description": "Delete selected pages.",
+    "options": [
+      {
+        "key": "pages",
+        "label": "Pages to remove",
+        "initial": "1"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "organize",
+    "name": "Organize PDF",
+    "category": "Organization",
+    "description": "Reorder or duplicate pages.",
+    "options": [
+      {
+        "key": "pages",
+        "label": "New order (e.g. 3,1,2,2)",
+        "initial": "1"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "duplicate",
+    "name": "Duplicate pages",
+    "category": "Organization",
+    "description": "Repeat each selected page once.",
+    "options": [
+      {
+        "key": "pages",
+        "label": "Pages to duplicate",
+        "initial": "1"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "compress",
+    "name": "Compress PDF",
+    "category": "Edit & optimize",
+    "description": "Lossless stream compression; size may not decrease.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "rotate",
+    "name": "Rotate PDF",
+    "category": "Edit & optimize",
+    "description": "Rotate all or selected pages.",
+    "options": [
+      {
+        "key": "angle",
+        "label": "Degrees (90, 180, 270)",
+        "initial": "90"
+      },
+      {
+        "key": "pages",
+        "label": "Pages (blank = all)",
+        "initial": ""
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "crop",
+    "name": "Crop PDF",
+    "category": "Edit & optimize",
+    "description": "Trim margins in PDF points; not secure redaction.",
+    "options": [
+      {
+        "key": "margin",
+        "label": "Margin (points)",
+        "initial": "24"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "watermark",
+    "name": "Watermark",
+    "category": "Edit & optimize",
+    "description": "Add translucent text to every page.",
+    "options": [
+      {
+        "key": "text",
+        "label": "Watermark text",
+        "initial": "CONFIDENTIAL"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "number",
+    "name": "Page numbers",
+    "category": "Edit & optimize",
+    "description": "Add sequential footer numbers.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "edit",
+    "name": "Add text",
+    "category": "Edit & optimize",
+    "description": "Add text at a position on one page.",
+    "options": [
+      {
+        "key": "text",
+        "label": "Text",
+        "initial": "Hello"
+      },
+      {
+        "key": "page",
+        "label": "Page",
+        "initial": "1"
+      },
+      {
+        "key": "x",
+        "label": "X (points)",
+        "initial": "50"
+      },
+      {
+        "key": "y",
+        "label": "Y (points)",
+        "initial": "50"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "repair",
+    "name": "Repair PDF",
+    "category": "Edit & optimize",
+    "description": "Attempt to reopen and rewrite damaged PDFs.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "flatten",
+    "name": "Flatten PDF",
+    "category": "Edit & optimize",
+    "description": "Rasterize pages; text will no longer be selectable.",
+    "options": [
+      {
+        "key": "dpi",
+        "label": "DPI",
+        "initial": "144"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "pdf-jpg",
+    "name": "PDF to JPG",
+    "category": "Convert",
+    "description": "Render pages to JPG in a ZIP.",
+    "options": [
+      {
+        "key": "dpi",
+        "label": "DPI (72–200)",
+        "initial": "144"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "jpg-pdf",
+    "name": "Images to PDF",
+    "category": "Convert",
+    "description": "Combine JPG, PNG or WebP into PDF.",
+    "options": [],
+    "multiple": true,
+    "accept": ".jpg,.jpeg,.png,.webp"
+  },
+  {
+    "id": "word-pdf",
+    "name": "Word to PDF",
+    "category": "Convert",
+    "description": "Convert DOCX using LibreOffice.",
+    "options": [],
+    "multiple": false,
+    "accept": ".docx"
+  },
+  {
+    "id": "excel-pdf",
+    "name": "Excel to PDF",
+    "category": "Convert",
+    "description": "Convert XLSX using LibreOffice.",
+    "options": [],
+    "multiple": false,
+    "accept": ".xlsx"
+  },
+  {
+    "id": "ppt-pdf",
+    "name": "PowerPoint to PDF",
+    "category": "Convert",
+    "description": "Convert PPTX using LibreOffice.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pptx"
+  },
+  {
+    "id": "pdf-word",
+    "name": "PDF to Word",
+    "category": "Convert",
+    "description": "Reconstruct editable DOCX from extracted text.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "pdf-excel",
+    "name": "PDF to Excel",
+    "category": "Convert",
+    "description": "Extract detected tables; falls back to lines.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "pdf-ppt",
+    "name": "PDF to PowerPoint",
+    "category": "Convert",
+    "description": "One rendered image per slide.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "html-pdf",
+    "name": "HTML to PDF (text)",
+    "category": "Convert",
+    "description": "Extract HTML text and make a PDF; no remote resources.",
+    "options": [],
+    "multiple": false,
+    "accept": ".html,.htm"
+  },
+  {
+    "id": "pdf-text",
+    "name": "PDF to Text",
+    "category": "Convert",
+    "description": "Extract selectable text.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "pdf-markdown",
+    "name": "PDF to Markdown",
+    "category": "Convert",
+    "description": "Extract text with page headings.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "protect",
+    "name": "Protect PDF",
+    "category": "Security",
+    "description": "Encrypt with AES-256.",
+    "options": [
+      {
+        "key": "password",
+        "label": "New password",
+        "initial": ""
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "unlock",
+    "name": "Unlock PDF",
+    "category": "Security",
+    "description": "Remove encryption using your valid password.",
+    "options": [
+      {
+        "key": "password",
+        "label": "Current password",
+        "initial": ""
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "redact",
+    "name": "Redact text",
+    "category": "Security",
+    "description": "Permanently remove matched visible text; inspect output.",
+    "options": [
+      {
+        "key": "text",
+        "label": "Exact text to remove",
+        "initial": ""
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "sign",
+    "name": "Add signature text",
+    "category": "Security",
+    "description": "Add a visible signature label (not cryptographic).",
+    "options": [
+      {
+        "key": "text",
+        "label": "Signature name",
+        "initial": ""
+      },
+      {
+        "key": "page",
+        "label": "Page",
+        "initial": "1"
+      },
+      {
+        "key": "x",
+        "label": "X (points)",
+        "initial": "50"
+      },
+      {
+        "key": "y",
+        "label": "Y (points)",
+        "initial": "50"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "compare",
+    "name": "Compare PDF",
+    "category": "Security",
+    "description": "Compare extracted text from exactly two PDFs.",
+    "options": [],
+    "multiple": true,
+    "accept": ".pdf"
+  },
+  {
+    "id": "forms",
+    "name": "Export form fields",
+    "category": "Security",
+    "description": "Export existing field names and values as JSON.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "ocr",
+    "name": "OCR PDF",
+    "category": "OCR & AI",
+    "description": "Rasterize and OCR using local Tesseract.",
+    "options": [
+      {
+        "key": "language",
+        "label": "Language (eng, ita, eng+ita)",
+        "initial": "eng"
+      },
+      {
+        "key": "dpi",
+        "label": "DPI",
+        "initial": "150"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "scan",
+    "name": "Scan images to PDF",
+    "category": "OCR & AI",
+    "description": "Create a searchable PDF from uploaded images.",
+    "options": [
+      {
+        "key": "language",
+        "label": "Language (eng, ita, eng+ita)",
+        "initial": "eng"
+      }
+    ],
+    "multiple": true,
+    "accept": ".jpg,.jpeg,.png,.webp"
+  },
+  {
+    "id": "summarize",
+    "name": "Summarize PDF",
+    "category": "OCR & AI",
+    "description": "Optional local Ollama; outputs text.",
+    "options": [],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "translate",
+    "name": "Translate PDF text",
+    "category": "OCR & AI",
+    "description": "Optional local Ollama; outputs text, not original layout.",
+    "options": [
+      {
+        "key": "language",
+        "label": "Target language",
+        "initial": "Italian"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  },
+  {
+    "id": "ai-extract",
+    "name": "AI data extraction",
+    "category": "OCR & AI",
+    "description": "Optional local Ollama; extract requested fields.",
+    "options": [
+      {
+        "key": "text",
+        "label": "Fields or question",
+        "initial": "List key dates"
+      }
+    ],
+    "multiple": false,
+    "accept": ".pdf"
+  }
+]
